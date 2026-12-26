@@ -4,7 +4,9 @@ Windows için iki oktavlık sanal piyano. Sesler 48 kHz hızında gerçek zamanl
 
 ## Çalmak için
 
-[JSU-Piano.exe dosyasını indir](https://github.com/yagzstudio/JSU-Piano/releases/latest/download/JSU-Piano.exe). Ekrandaki tuşlara fareyle tıkla veya bilgisayar klavyesini kullan.
+> **Güvenlik uyarısı** — Microsoft Defender hem mevcut EXE hem de yerel derleme için SpyLoader uyarısı verdi. İnceleme tamamlanana kadar çalıştırılabilir dosya yayımlanmıyor. Koruma uyarılarını göz ardı etmeyin.
+
+Ekrandaki tuşlara fareyle tıkla veya bilgisayar klavyesini kullan.
 
 | Tuş | İşlev |
 | --- | --- |
@@ -21,3 +23,4 @@ MinGW-w64 kurulu bir Windows terminalinde proje klasöründen çalıştır.
 ~~~sh
 g++ -std=c++17 -O2 -municode -mwindows -static -o JSU-Piano.exe piyano.cpp -lwinmm -lgdi32 -luser32 -lcomdlg32
 ~~~
+
